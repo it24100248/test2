@@ -1,23 +1,22 @@
 {
-  "name": "item-manager-backend",
+  "name": "item-manager-frontend",
+  "private": true,
   "version": "1.0.0",
-  "description": "Backend API for the MERN Item Manager Lab Test",
-  "main": "server.js",
   "type": "module",
   "scripts": {
-    "dev": "nodemon server.js",
-    "start": "node server.js"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "dependencies": {
-    "cors": "^2.8.6",
-    "dotenv": "^16.6.1",
-    "express": "^4.22.1",
-    "mongoose": "^8.23.1"
+    "axios": "^1.7.7",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2",
+    "vite": "^5.4.21"
   },
   "devDependencies": {
-    "nodemon": "^3.1.14"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC"
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.21"
+  }
 }
